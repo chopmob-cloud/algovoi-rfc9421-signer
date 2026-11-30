@@ -86,6 +86,13 @@ The full invitation is at https://docs.algovoi.co.uk/canonicalisation-substrate#
 
 ## Related
 
+<!-- related:begin -->
+- [`algovoi-rfc9421-verifier`](https://github.com/chopmob-cloud/algovoi-rfc9421-verifier): the matching verifier, same canonicalisation and test vectors
+- [`algovoi-rfc9421-keyid`](https://github.com/chopmob-cloud/algovoi-rfc9421-keyid): the SSRF-guarded keyid resolver for did:key, did:web and HTTPS
+- [`algovoi-rfc9421-ecdsa`](https://github.com/chopmob-cloud/algovoi-rfc9421-ecdsa): the pure ECDSA (P-256/P-384) add-on for the verifier
+- [`algovoi-rfc9421-conformance`](https://github.com/chopmob-cloud/algovoi-rfc9421-conformance): the cross-language RFC 9421 conformance battery
+<!-- related:end -->
+
 - [AlgoVoi substrate hub](https://chopmob-cloud.github.io/): the open JCS (RFC 8785) canonicalisation substrate for agentic payments
 - [Canonicalisation substrate docs](https://docs.algovoi.co.uk/canonicalisation-substrate)
 - [Agentic payment receipts](https://docs.algovoi.co.uk/agentic-payment-receipts): verifiable receipts across x402, AP2, A2A and MPP
